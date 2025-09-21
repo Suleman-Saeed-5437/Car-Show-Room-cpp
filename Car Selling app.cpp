@@ -60,11 +60,12 @@ int main() {
     cout << "Enter Car Price: ";
     cin >> price;
     if (price <= 0) {
-        cout << "? Invalid Price! Price must be greater than 0." << endl;
+        cout << "Invalid Price! Price must be greater than 0." << endl;
         return 0;
     }
     Showroom s(carName, price, engineType, ownerName);
     s.displayDetails();
     return 0;
 }
+
 
